@@ -1,0 +1,23 @@
+[project]
+name = "logicgo"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Zeel Patel", email = "zrpatel9260@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi[standard]>=0.168.0",
+    "pymongo>=4.20.3",
+    "python-dotenv>=1.2.4",
+    "torch>=2.15.0",
+    "transformers>=5.27.1",
+]
+
+[project.scripts]
+logicgo = "logicgo:main"
+
+[build-system]
+requires = ["uv_build>=0.12.10,<0.13.0"]
+build-backend = "uv_build"
